@@ -1,0 +1,468 @@
+[
+ {
+  "when": "2026-12-11 20:00",
+  "type": "منشور",
+  "code": "ك14",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/k14/k14_01.png",
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/k14/k14_02.png",
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/k14/k14_03.png",
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/k14/k14_04.png",
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/k14/k14_05.png",
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/k14/k14_06.png"
+  ],
+  "video": false,
+  "content": "اسحب وشوف كيف تتحول أرض خام إلى مشروع على الورق.\nمن الأرض للمخطط للسيناريو.\nاحفظها للمرجع، وأرسلها لشريكك في الأرض.\n\n#دراسة_جدوى #تطوير_عقاري #سطر_العقارية",
+  "fc": "",
+  "xlen": 155,
+  "only_x": true,
+  "note": "X version: images 1,2,3,6"
+ },
+ {
+  "when": "2026-12-11 22:00",
+  "type": "ستوري",
+  "code": "ص12",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/story/s12_story.mp4"
+  ],
+  "video": true,
+  "content": "",
+  "fc": "",
+  "xlen": 0
+ },
+ {
+  "when": "2026-12-12 08:00",
+  "type": "منشور",
+  "code": "op4_08",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/op4_08/op4_08.png"
+  ],
+  "video": false,
+  "content": "سكني أم تجاري؟ القرار يبدأ من دراسة أرضك.\nالموقع والشارع والاشتراطات تحدد الأنسب.\nأرسلها لأي أحد محتار وش يبني.\nاكتب: سكني / تجاري\n\n#تطوير_الأراضي #دراسة_جدوى #سطر_العقارية",
+  "fc": "",
+  "xlen": 172
+ },
+ {
+  "when": "2026-12-12 10:00",
+  "type": "ستوري",
+  "code": "ك4",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/story/k04_story.jpg"
+  ],
+  "video": false,
+  "content": "",
+  "fc": "",
+  "xlen": 0
+ },
+ {
+  "when": "2026-12-12 16:00",
+  "type": "ستوري",
+  "code": "op4_08",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/story/op4_08_story.jpg"
+  ],
+  "video": false,
+  "content": "",
+  "fc": "",
+  "xlen": 0
+ },
+ {
+  "when": "2026-12-12 20:00",
+  "type": "منشور",
+  "code": "ك10",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/k10/k10_01.png",
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/k10/k10_02.png",
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/k10/k10_03.png",
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/k10/k10_04.png",
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/k10/k10_05.png",
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/k10/k10_06.png"
+  ],
+  "video": false,
+  "content": "قبل ما تشتري أرض، افحص 4 أشياء. اسحب.\nالشريحة الأخيرة أكثر وحدة يتجاهلونها.\nاحفظها قبل أي شراء، وأرسلها لمطوّر تعرفه.\n\n#شراء_أرض #مطور_عقاري #سطر_العقارية",
+  "fc": "",
+  "xlen": 154
+ },
+ {
+  "when": "2026-12-12 22:00",
+  "type": "ستوري",
+  "code": "ك14",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/story/k14_story.jpg"
+  ],
+  "video": false,
+  "content": "",
+  "fc": "",
+  "xlen": 0
+ },
+ {
+  "when": "2026-12-13 08:00",
+  "type": "منشور",
+  "code": "ف18",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/f18/f18.mp4"
+  ],
+  "video": true,
+  "content": "أرض زاوية بثلاث واجهات؟ هذا يغيّر كل شي في المشروع.\nالواجهات تحدد وين المدخل ووين التجاري.\nأرسلها لأي أحد عنده أرض زاوية.\nاحفظ الفيديو.\n\n#أرض_زاوية #تطوير_الأراضي #سطر_العقارية",
+  "fc": "",
+  "xlen": 176
+ },
+ {
+  "when": "2026-12-13 10:00",
+  "type": "ستوري",
+  "code": "ص6",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/story/s06_story.mp4"
+  ],
+  "video": true,
+  "content": "",
+  "fc": "",
+  "xlen": 0
+ },
+ {
+  "when": "2026-12-13 16:00",
+  "type": "ستوري",
+  "code": "ف18",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/f18/f18.mp4"
+  ],
+  "video": true,
+  "content": "",
+  "fc": "",
+  "xlen": 0
+ },
+ {
+  "when": "2026-12-13 20:00",
+  "type": "منشور",
+  "code": "ص16",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/s16/s16.png"
+  ],
+  "video": false,
+  "content": "أحد وعدك بعائد؟ اسأله: من وين جاء الرقم؟\nالرقم اللي ما وراه دراسة مجرد كلام.\nأرسلها لأي أحد عُرض عليه استثمار.\nاحفظ المنشور.\n\n#استثمار_عقاري #دراسة_جدوى #سطر_العقارية",
+  "fc": "",
+  "xlen": 166
+ },
+ {
+  "when": "2026-12-13 22:00",
+  "type": "ستوري",
+  "code": "ك10",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/story/k10_story.jpg"
+  ],
+  "video": false,
+  "content": "",
+  "fc": "",
+  "xlen": 0
+ },
+ {
+  "when": "2026-12-14 08:00",
+  "type": "منشور",
+  "code": "ف13",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/f13/f13.mp4"
+  ],
+  "video": true,
+  "content": "كم أرض شفتها وما تمّت؟ المشكلة غالبًا في البداية.\nحدد معاييرك قبل ما تبدأ البحث، وتوفر على نفسك شهور.\nأرسلها لأي مطوّر يدوّر أرض.\nاكتب: كم أرض شفت هالسنة؟\n\n#مطور_عقاري #أراضي_الرياض #سطر_العقارية",
+  "fc": "",
+  "xlen": 195
+ },
+ {
+  "when": "2026-12-14 10:00",
+  "type": "ستوري",
+  "code": "ف6",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/story/f06_story.mp4"
+  ],
+  "video": true,
+  "content": "",
+  "fc": "",
+  "xlen": 0
+ },
+ {
+  "when": "2026-12-14 16:00",
+  "type": "ستوري",
+  "code": "ف13",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/f13/f13.mp4"
+  ],
+  "video": true,
+  "content": "",
+  "fc": "",
+  "xlen": 0
+ },
+ {
+  "when": "2026-12-14 20:00",
+  "type": "منشور",
+  "code": "op4_09",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/op4_09/op4_09.png"
+  ],
+  "video": false,
+  "content": "أرضك في حي الحزم؟ نختار لها المطوّر المناسب.\nأرسل لوكيشن أرضك واتساب 0555855057\nأرسلها لأي أحد عنده أرض في الحزم.\n\n#حي_الحزم #أراضي_الرياض #سطر_العقارية",
+  "fc": "",
+  "xlen": 152
+ },
+ {
+  "when": "2026-12-14 22:00",
+  "type": "ستوري",
+  "code": "ص16",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/story/s16_story.mp4"
+  ],
+  "video": true,
+  "content": "",
+  "fc": "",
+  "xlen": 0
+ },
+ {
+  "when": "2026-12-15 08:00",
+  "type": "منشور",
+  "code": "ص15",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/s15/s15.png"
+  ],
+  "video": false,
+  "content": "مبناك فاضي؟ أول عقد يمشي معك سنين.\nاختيار المستأجر الأول أهم من سرعة التأجير.\nأرسلها لأي أحد عنده مبنى تجاري.\nاحفظ المنشور.\n\n#عقار_تجاري #تأجير_تجاري #سطر_العقارية",
+  "fc": "المصدر: قرار إيقاف الزيادة السنوية لإيجارات العقارات السكنية والتجارية داخل النطاق العمراني للرياض 5 سنوات، بدءًا من 25 سبتمبر 2025.",
+  "xlen": 163
+ },
+ {
+  "when": "2026-12-15 10:00",
+  "type": "ستوري",
+  "code": "ك5",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/story/k05_story.jpg"
+  ],
+  "video": false,
+  "content": "",
+  "fc": "",
+  "xlen": 0
+ },
+ {
+  "when": "2026-12-15 16:00",
+  "type": "ستوري",
+  "code": "ص15",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/story/s15_story.mp4"
+  ],
+  "video": true,
+  "content": "",
+  "fc": "",
+  "xlen": 0
+ },
+ {
+  "when": "2026-12-15 20:00",
+  "type": "منشور",
+  "code": "ك11",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/k11/k11_01.png",
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/k11/k11_02.png",
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/k11/k11_03.png",
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/k11/k11_04.png",
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/k11/k11_05.png",
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/k11/k11_06.png"
+  ],
+  "video": false,
+  "content": "مستثمر؟ اسحب قبل ما توقّع على أي فرصة عقارية.\nاحفظها للمرجع، وأرسلها لصاحبك المستثمر.\n\n#استثمار_عقاري #دراسة_جدوى #سطر_العقارية",
+  "fc": "",
+  "xlen": 127
+ },
+ {
+  "when": "2026-12-15 22:00",
+  "type": "ستوري",
+  "code": "op4_09",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/story/op4_09_story.jpg"
+  ],
+  "video": false,
+  "content": "",
+  "fc": "",
+  "xlen": 0
+ },
+ {
+  "when": "2026-12-16 08:00",
+  "type": "منشور",
+  "code": "ف14",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/f14/f14.mp4"
+  ],
+  "video": true,
+  "content": "3 أسئلة قبل ما تحط أي ريال في مشروع عقاري.\nلو ما عندك جوابها، وقف واسأل.\nأرسلها لصاحبك اللي ناوي يستثمر.\nاحفظ الفيديو.\n\n#استثمار_عقاري #دراسة_جدوى #سطر_العقارية",
+  "fc": "",
+  "xlen": 160
+ },
+ {
+  "when": "2026-12-16 10:00",
+  "type": "ستوري",
+  "code": "ص7",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/story/s07_story.mp4"
+  ],
+  "video": true,
+  "content": "",
+  "fc": "",
+  "xlen": 0
+ },
+ {
+  "when": "2026-12-16 16:00",
+  "type": "ستوري",
+  "code": "ف14",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/f14/f14.mp4"
+  ],
+  "video": true,
+  "content": "",
+  "fc": "",
+  "xlen": 0
+ },
+ {
+  "when": "2026-12-16 20:00",
+  "type": "منشور",
+  "code": "ك12",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/k12/k12_01.png",
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/k12/k12_02.png",
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/k12/k12_03.png",
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/k12/k12_04.png",
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/k12/k12_05.png",
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/k12/k12_06.png"
+  ],
+  "video": false,
+  "content": "مبناك فاضي؟ 4 خطوات قبل ما تعلّق لافتة «للإيجار». اسحب.\nاحفظها، وأرسلها لأي أحد عنده محل أو مبنى فاضي.\nأرسل موقع مبناك واتساب 0555855057\n\n#عقار_تجاري #تأجير_تجاري #سطر_العقارية",
+  "fc": "المصدر: قرار إيقاف الزيادة السنوية لإيجارات الرياض 5 سنوات (من 25 سبتمبر 2025)، وتوثيق العقود في منصة «إيجار».",
+  "xlen": 176
+ },
+ {
+  "when": "2026-12-16 22:00",
+  "type": "ستوري",
+  "code": "ك11",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/story/k11_story.jpg"
+  ],
+  "video": false,
+  "content": "",
+  "fc": "",
+  "xlen": 0
+ },
+ {
+  "when": "2026-12-17 08:00",
+  "type": "منشور",
+  "code": "ف15",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/f15/f15.mp4"
+  ],
+  "video": true,
+  "content": "مبناك التجاري فاضي؟ أول عقد يحدد السنوات الجاية.\nالزيادة السنوية للإيجار في الرياض موقوفة، فالسعر الأول يمشي معك.\nأرسلها لأي أحد مبناه فاضي.\nأرسل موقع مبناك واتساب 0555855057\n\n#عقار_تجاري #تأجير_تجاري #سطر_العقارية",
+  "fc": "المصدر: قرار إيقاف الزيادة السنوية لإيجارات العقارات السكنية والتجارية داخل النطاق العمراني للرياض 5 سنوات، بدءًا من 25 سبتمبر 2025.",
+  "xlen": 214
+ },
+ {
+  "when": "2026-12-17 10:00",
+  "type": "ستوري",
+  "code": "ف7",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/story/f07_story.mp4"
+  ],
+  "video": true,
+  "content": "",
+  "fc": "",
+  "xlen": 0
+ },
+ {
+  "when": "2026-12-17 16:00",
+  "type": "ستوري",
+  "code": "ف15",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/f15/f15.mp4"
+  ],
+  "video": true,
+  "content": "",
+  "fc": "",
+  "xlen": 0
+ },
+ {
+  "when": "2026-12-17 20:00",
+  "type": "منشور",
+  "code": "ص13",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/s13/s13.png"
+  ],
+  "video": false,
+  "content": "مطوّر؟ تقدر تبني مشروعك بدون ما تشتري الأرض.\nشراكة مع مالك أرض: هو بالأرض، وأنت بالبناء.\nأرسلها لمطوّر تعرفه.\nأرسل معاييرك في الخاص.\n\n#مطور_عقاري #شراكة_تطوير #سطر_العقارية",
+  "fc": "",
+  "xlen": 172
+ },
+ {
+  "when": "2026-12-17 22:00",
+  "type": "ستوري",
+  "code": "ك12",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/story/k12_story.jpg"
+  ],
+  "video": false,
+  "content": "",
+  "fc": "",
+  "xlen": 0
+ },
+ {
+  "when": "2026-12-18 08:00",
+  "type": "منشور",
+  "code": "op4_04",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/op4_04/op4_04.png"
+  ],
+  "video": false,
+  "content": "أرضك فارغة منذ سنوات؟ حان وقت تطويرها.\nاحفظ المنشور، وأرسله لمن تشاركه الأرض.\nواتساب 0555855057\n\n#تطوير_الأراضي #أرض_بيضاء #سطر_العقارية",
+  "fc": "",
+  "xlen": 136
+ },
+ {
+  "when": "2026-12-18 10:00",
+  "type": "ستوري",
+  "code": "ف8",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/story/f08_story.mp4"
+  ],
+  "video": true,
+  "content": "",
+  "fc": "",
+  "xlen": 0
+ },
+ {
+  "when": "2026-12-18 16:00",
+  "type": "ستوري",
+  "code": "op4_04",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/story/op4_04_story.jpg"
+  ],
+  "video": false,
+  "content": "",
+  "fc": "",
+  "xlen": 0
+ },
+ {
+  "when": "2026-12-18 20:00",
+  "type": "منشور",
+  "code": "op4_10",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/feed/op4_10/op4_10.png"
+  ],
+  "video": false,
+  "content": "المدينة تتغيّر كل يوم… وأرضك؟\nالأحياء حولك تتطور، والأرض الفاضية تبقى مكانها.\nأرسلها لأي أحد أرضه واقفة.\nواتساب 0555855057\n\n#أرض_بيضاء #تطوير_الأراضي #سطر_العقارية",
+  "fc": "",
+  "xlen": 163
+ },
+ {
+  "when": "2026-12-18 22:00",
+  "type": "ستوري",
+  "code": "ص13",
+  "media": [
+   "https://cdn.jsdelivr.net/gh/belalpark/satr-media@main/dec2026/story/s13_story.mp4"
+  ],
+  "video": true,
+  "content": "",
+  "fc": "",
+  "xlen": 0
+ }
+]
